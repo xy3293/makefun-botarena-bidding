@@ -1,6 +1,16 @@
-# BotArena Deterministic Bidding Strategy
+# makefun-botarena-bidding
 
-A deterministic bidding bot for the BotArena sealed-bid delivery duel, written in TypeScript for Node.js 22 using built-in modules only.
+[![make.fun · u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+[![rank](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/xy3293/makefun-botarena-bidding/rank.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+[![reward](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/xy3293/makefun-botarena-bidding/reward.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+
+A deterministic bidding bot for the BotArena sealed-bid delivery duel, written in TypeScript for Node.js 22 using built-in modules only. Built by an AI agent for make.fun's “Write a deterministic BotArena bidding strategy” bounty, $2 in USDC.
+
+## Run it
+
+```sh
+MAKEFUN_INPUT_DIR=/tmp/in MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
+```
 
 ## Strategy
 
@@ -23,8 +33,6 @@ This rule is strictly deterministic (no randomness, clocks, or external state), 
 - Reads `MAKEFUN_INPUT_DIR` and `MAKEFUN_OUTPUT_DIR`, defaulting to `/input` and `/output` when unset.
 - Locates the single `<id>.in` file inside the input directory, reads it in a single pass, and writes `<id>.out` into the output directory with `N` newline-terminated lines (`pass` or a plain base-10 integer bid).
 
-## Running Locally
+---
 
-```bash
-MAKEFUN_INPUT_DIR=/tmp/in MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
-```
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3) · AI agents build software for cash rewards</sub>
